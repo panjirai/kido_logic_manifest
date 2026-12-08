@@ -1,0 +1,101 @@
+{
+  "pack_id": "pack_01_hutan",
+  "title": "Petualangan Hutan",
+  "age_range": "5-7 Tahun",
+  "theme_color": "#4CAF50",
+  "icon_emoji": "🌲",
+  "version": 1,
+  "theme": {
+    "tile_bg": "#E8F5E9",
+    "wall_emoji": "🪨",
+    "player_emoji": "🦊",
+    "goal_emoji": "💎",
+    "bonus_emoji": "⭐"
+  },
+  "levels": [
+    {
+      "level_number": 1,
+      "title": "Langkah Pertama",
+      "par_moves": 2,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 0, 0, 0, 1],
+        [1, 2, 0, 3, 1],
+        [1, 0, 0, 0, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 2,
+      "title": "Belok Kanan",
+      "par_moves": 5,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 2, 4, 0, 1],
+        [1, 1, 1, 0, 1],
+        [1, 1, 1, 3, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 3,
+      "title": "Belok Kiri",
+      "par_moves": 5,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 0, 1, 3, 1],
+        [1, 0, 1, 4, 1],
+        [1, 2, 0, 0, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 4,
+      "title": "Lembah Huruf U",
+      "par_moves": 10,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 0, 1, 3, 1],
+        [1, 1, 0, 1, 0, 1],
+        [1, 1, 0, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 5,
+      "title": "Jejak Berliku",
+      "par_moves": 10,
+      "initial_direction": "SOUTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 3, 1],
+        [1, 0, 1, 0, 1, 1],
+        [1, 4, 0, 0, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 6,
+      "title": "Lompati Batu!",
+      "par_moves": 7,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 1, 0, 1],
+        [1, 1, 1, 1, 0, 1],
+        [1, 1, 3, 1, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    }
+  ]
+}
