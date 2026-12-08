@@ -1,0 +1,101 @@
+{
+  "pack_id": "pack_09_kebun",
+  "title": "Kebun Bunga & Lebah",
+  "age_range": "5-7 Tahun",
+  "theme_color": "#FBC02D",
+  "icon_emoji": "🐝",
+  "version": 1,
+  "theme": {
+    "tile_bg": "#FFFDE7",
+    "wall_emoji": "🌻",
+    "player_emoji": "🐝",
+    "goal_emoji": "🍯",
+    "bonus_emoji": "⭐"
+  },
+  "levels": [
+    {
+      "level_number": 1,
+      "title": "Bunga Pagi",
+      "par_moves": 2,
+      "initial_direction": "SOUTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1],
+        [1, 2, 1],
+        [1, 4, 1],
+        [1, 3, 1],
+        [1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 2,
+      "title": "Kelopak Kuning",
+      "par_moves": 5,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 2, 4, 0, 1],
+        [1, 1, 1, 0, 1],
+        [1, 1, 1, 3, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 3,
+      "title": "Taman Mawar",
+      "par_moves": 5,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 0, 4, 3, 1],
+        [1, 0, 1, 1, 1],
+        [1, 2, 1, 1, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 4,
+      "title": "Terbang Tinggi",
+      "par_moves": 4,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 1, 1, 3, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 5,
+      "title": "Jalur Nektar",
+      "par_moves": 8,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 0, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 3, 4, 0, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 6,
+      "title": "Sarang Madu",
+      "par_moves": 7,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 1, 0, 1],
+        [1, 1, 1, 1, 0, 1],
+        [1, 1, 3, 1, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    }
+  ]
+}

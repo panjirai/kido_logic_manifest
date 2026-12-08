@@ -1,0 +1,100 @@
+{
+  "pack_id": "pack_08_robot",
+  "title": "Laboratorium Robot",
+  "age_range": "8-10 Tahun",
+  "theme_color": "#546E7A",
+  "icon_emoji": "🤖",
+  "version": 1,
+  "theme": {
+    "tile_bg": "#ECEFF1",
+    "wall_emoji": "⚡",
+    "player_emoji": "🤖",
+    "goal_emoji": "🔋",
+    "bonus_emoji": "⭐"
+  },
+  "levels": [
+    {
+      "level_number": 1,
+      "title": "Sirkuit Awal",
+      "par_moves": 3,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1],
+        [1, 3, 1],
+        [1, 4, 1],
+        [1, 0, 1],
+        [1, 2, 1],
+        [1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 2,
+      "title": "Kabel Listrik",
+      "par_moves": 7,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 0, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 1, 1, 0, 3, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 3,
+      "title": "Lompatan Laser",
+      "par_moves": 2,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 1, 3, 1],
+        [1, 1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 4,
+      "title": "Gerbang Chip",
+      "par_moves": 6,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 3, 1, 4, 0, 1],
+        [1, 1, 1, 1, 4, 1],
+        [1, 1, 1, 1, 2, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 5,
+      "title": "Lantai Sensor",
+      "par_moves": 10,
+      "initial_direction": "SOUTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 3, 1],
+        [1, 0, 1, 0, 1, 1],
+        [1, 4, 0, 0, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 6,
+      "title": "Baterai Inti",
+      "par_moves": 7,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1],
+        [1, 3, 1, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    }
+  ]
+}

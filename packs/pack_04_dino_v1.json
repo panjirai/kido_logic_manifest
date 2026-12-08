@@ -1,0 +1,102 @@
+{
+  "pack_id": "pack_04_dino",
+  "title": "Taman Dinosaurus",
+  "age_range": "5-8 Tahun",
+  "theme_color": "#689F38",
+  "icon_emoji": "🦕",
+  "version": 1,
+  "theme": {
+    "tile_bg": "#F1F8E9",
+    "wall_emoji": "🌋",
+    "player_emoji": "🦖",
+    "goal_emoji": "🥚",
+    "bonus_emoji": "⭐"
+  },
+  "levels": [
+    {
+      "level_number": 1,
+      "title": "Jejak T-Rex",
+      "par_moves": 3,
+      "initial_direction": "SOUTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 0, 2, 0, 1],
+        [1, 0, 4, 0, 1],
+        [1, 0, 0, 0, 1],
+        [1, 0, 3, 0, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 2,
+      "title": "Telur Emas",
+      "par_moves": 5,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 4, 0, 3, 1],
+        [1, 0, 1, 1, 1],
+        [1, 2, 1, 1, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 3,
+      "title": "Lembah Pakis",
+      "par_moves": 8,
+      "initial_direction": "WEST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 0, 4, 0, 2, 1],
+        [1, 0, 1, 1, 1, 1],
+        [1, 0, 3, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 4,
+      "title": "Kawah Merapi",
+      "par_moves": 4,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 1, 1, 3, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 5,
+      "title": "Sungai Purba",
+      "par_moves": 11,
+      "initial_direction": "SOUTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 3, 0, 1],
+        [1, 4, 1, 1, 0, 1],
+        [1, 0, 0, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 6,
+      "title": "Sarang Dino",
+      "par_moves": 8,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 1, 0, 1],
+        [1, 1, 1, 1, 1, 1],
+        [1, 3, 0, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    }
+  ]
+}

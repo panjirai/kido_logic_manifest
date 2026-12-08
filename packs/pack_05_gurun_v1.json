@@ -1,0 +1,101 @@
+{
+  "pack_id": "pack_05_gurun",
+  "title": "Piramida Gurun",
+  "age_range": "7-10 Tahun",
+  "theme_color": "#F57C00",
+  "icon_emoji": "🐪",
+  "version": 1,
+  "theme": {
+    "tile_bg": "#FFF3E0",
+    "wall_emoji": "🌵",
+    "player_emoji": "🐪",
+    "goal_emoji": "🏺",
+    "bonus_emoji": "⭐"
+  },
+  "levels": [
+    {
+      "level_number": 1,
+      "title": "Pasir Emas",
+      "par_moves": 3,
+      "initial_direction": "WEST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 3, 4, 0, 2],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 2,
+      "title": "Oasis Sejuk",
+      "par_moves": 5,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 0, 4, 3, 1],
+        [1, 0, 1, 1, 1],
+        [1, 2, 1, 1, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 3,
+      "title": "Lompat Kaktus",
+      "par_moves": 6,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 1, 1, 0, 3, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 4,
+      "title": "Lorong Piramida",
+      "par_moves": 11,
+      "initial_direction": "SOUTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 3, 0, 1],
+        [1, 4, 1, 1, 0, 1],
+        [1, 0, 0, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 5,
+      "title": "Badai Pasir",
+      "par_moves": 7,
+      "initial_direction": "WEST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 3, 1, 4, 0, 1],
+        [1, 1, 1, 1, 0, 1],
+        [1, 1, 1, 1, 4, 1],
+        [1, 1, 1, 1, 2, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 6,
+      "title": "Ruang Firaun",
+      "par_moves": 9,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 3, 1, 4, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 0, 4, 0, 1, 1],
+        [1, 2, 1, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    }
+  ]
+}

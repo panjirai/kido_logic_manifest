@@ -1,0 +1,99 @@
+{
+  "pack_id": "pack_11_pelangi",
+  "title": "Pulau Pelangi",
+  "age_range": "5-10 Tahun",
+  "theme_color": "#EC407A",
+  "icon_emoji": "🌈",
+  "version": 1,
+  "theme": {
+    "tile_bg": "#FCE4EC",
+    "wall_emoji": "☁️",
+    "player_emoji": "🦄",
+    "goal_emoji": "🌈",
+    "bonus_emoji": "⭐"
+  },
+  "levels": [
+    {
+      "level_number": 1,
+      "title": "Awan Lembut",
+      "par_moves": 3,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 0, 3, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 2,
+      "title": "Lompat Awan",
+      "par_moves": 2,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 1, 3, 1],
+        [1, 1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 3,
+      "title": "Jalur Warna",
+      "par_moves": 7,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 0, 4, 0, 3, 1],
+        [1, 0, 1, 1, 1, 1],
+        [1, 4, 1, 1, 1, 1],
+        [1, 2, 1, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 4,
+      "title": "Taman Bintang",
+      "par_moves": 8,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 0, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 3, 4, 0, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 5,
+      "title": "Jembatan Langit",
+      "par_moves": 6,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 0, 4, 1, 1],
+        [1, 1, 1, 1, 1, 1],
+        [1, 3, 1, 4, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 6,
+      "title": "Ujung Pelangi",
+      "par_moves": 10,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 0, 1],
+        [1, 1, 1, 1, 0, 1],
+        [1, 4, 0, 1, 0, 1],
+        [1, 3, 1, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    }
+  ]
+}

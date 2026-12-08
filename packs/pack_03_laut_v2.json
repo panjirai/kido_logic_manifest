@@ -1,0 +1,112 @@
+{
+  "pack_id": "pack_03_laut",
+  "title": "Ekspedisi Bawah Laut",
+  "age_range": "6-9 Tahun",
+  "theme_color": "#0288D1",
+  "icon_emoji": "🐳",
+  "version": 2,
+  "theme": {
+    "tile_bg": "#E1F5FE",
+    "wall_emoji": "🌊",
+    "player_emoji": "🐙",
+    "goal_emoji": "🐚",
+    "bonus_emoji": "⭐"
+  },
+  "levels": [
+    {
+      "level_number": 1,
+      "title": "Terumbu Karang",
+      "par_moves": 2,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 2, 4, 3, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 2,
+      "title": "Arus Laut",
+      "par_moves": 6,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1],
+        [1, 2, 0, 1, 1],
+        [1, 1, 4, 1, 1],
+        [1, 1, 0, 3, 1],
+        [1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 3,
+      "title": "Lompat Karang",
+      "par_moves": 2,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 1, 3, 1],
+        [1, 1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 4,
+      "title": "Palung Dalam",
+      "par_moves": 5,
+      "initial_direction": "NORTH",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 3, 1, 4, 0, 1],
+        [1, 0, 1, 1, 0, 1],
+        [1, 0, 0, 0, 2, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 5,
+      "title": "Labirin Ubur-ubur",
+      "par_moves": 8,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 4, 0, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 3, 0, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 6,
+      "title": "Istana Mutiara",
+      "par_moves": 6,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 1, 1],
+        [1, 1, 1, 0, 1, 1],
+        [1, 3, 1, 4, 0, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    },
+    {
+      "level_number": 7,
+      "title": "Harta Kapal Karam",
+      "par_moves": 10,
+      "initial_direction": "EAST",
+      "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+      "grid": [
+        [1, 1, 1, 1, 1, 1],
+        [1, 2, 1, 4, 0, 1],
+        [1, 1, 1, 1, 0, 1],
+        [1, 4, 0, 1, 0, 1],
+        [1, 3, 1, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1]
+      ]
+    }
+  ]
+}
