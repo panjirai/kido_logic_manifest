@@ -85,7 +85,7 @@
     },
     {
       "level_number": 6,
-      "title": "Lompati Batu!",
+      "title": "Lompati Pohon!",
       "par_moves": 7,
       "initial_direction": "EAST",
       "available_commands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
