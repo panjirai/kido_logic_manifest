@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "manifest_version": 2,
+  "updated_at": "2026-12-08T10:00:00Z",
+  "packs": [
+    {
+      "pack_id": "pack_01_hutan",
+      "title": "Petualangan Hutan",
+      "age_range": "5-7 Tahun",
+      "theme_color": "#4CAF50",
+      "icon_emoji": "🌲",
+      "version": 1,
+      "download_url": "https://raw.githubusercontent.com/panjirai/kido_logic_manifest/main/packs/pack_01_hutan_v1.json"
+    },
+    {
+      "pack_id": "pack_02_angkasa",
+      "title": "Misi Luar Angkasa",
+      "age_range": "7-10 Tahun",
+      "theme_color": "#3F51B5",
+      "icon_emoji": "🚀",
+      "version": 1,
+      "download_url": "https://raw.githubusercontent.com/panjirai/kido_logic_manifest/main/packs/pack_02_angkasa_v1.json"
+    },
+    {
+      "pack_id": "pack_03_laut",
+      "title": "Ekspedisi Bawah Laut",
+      "age_range": "6-9 Tahun",
+      "theme_color": "#0288D1",
+      "icon_emoji": "🐳",
+      "version": 1,
+      "download_url": "https://raw.githubusercontent.com/panjirai/kido_logic_manifest/main/packs/pack_03_laut_v1.json"
+    }
+  ]
+}
